@@ -32,12 +32,15 @@ Some of the limitations of Desmos are the inverse of its strengths. For example,
 
 ## Accessibility and universal design
 
-Desmos supports a wide variety of visual configuration options, including adjusting colors, markers, and zoom levels, changing contrast, inverting colors, and even providing Braille tools. It also has other features which I did not have time to cover in my video, including audio traces for graphs, screen reader support, shortcuts and keyboard navigation, and dynamic alt text.
+### Visual
+Desmos supports a wide variety of visual configuration options, including adjusting colors, markers, and zoom levels, changing contrast, inverting colors, Braille tools, audio traces for graphs, screen reader support, shortcuts and keyboard navigation, and dynamic alt text.
 
+### Differentiated instruction
 For students with IEPs, Desmos templates can be easily modified, and unique links can be supplied to those students to support modified assignments. For example, students might benefit from seeing less information at once, or having certain steps filled in for them.
 
-The digital literacy divide may be an issue for students and teachers using Desmos. People who feel confident with technological tools will likely learn the interface quickly by trial and error, recognizing typical symbols for “menu” or “settings” and inferring which elements can be clicked or changed. However, people who are less familiar with the visual language of modern interface design may not be able to figure these things out unaided. Therefore, instructions will need to be very clear for the whole class, particularly the first few times that Desmos is used in a class. It may also be helpful to arrange students in groups or pairs so they can learn from one another as needed. 
-
-## Privacy and ethics
+## Privacy and digital literacy
 
 The Desmos application does not require an account, either for the teacher or the student. It is free for individuals and does not display ads. There is no age verification needed.
+
+### Digital literacy divide
+The digital literacy divide may be an issue for students and teachers using Desmos. People who feel confident with technological tools will likely learn the interface quickly by trial and error, recognizing typical symbols for “menu” or “settings” and inferring which elements can be clicked or changed. However, people who are less familiar with the visual language of modern interface design may not be able to figure these things out unaided. Therefore, instructions will need to be very clear for the whole class, particularly the first few times that Desmos is used in a class. It may also be helpful to arrange students in groups or pairs so they can learn from one another as needed. 
