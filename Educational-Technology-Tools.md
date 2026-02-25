@@ -1,3 +1,3 @@
 - https://listeningtowaves.com/oscilloscopeinfo
-- [[Desmos|Desmos Graphing Calculator]]
--[[Phet tutorial:[ ](https://www.youtube.com/watch?v=KMCTSdUyjBE)]]
+- [[Desmos|Desmos Graphing Calculator]]\
+-Phet tutorial:(https://www.youtube.com/watch?v=KMCTSdUyjBE)
