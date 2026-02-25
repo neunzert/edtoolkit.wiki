@@ -4,7 +4,11 @@
 
 Desmos provides an [online graphing calculator](https://www.desmos.com/calculator) with a number of interactive features. Unlike paper graphs or standard graphing calculators, it allows for easy incorporation of sliders to adjust certain variable values, as well as intuitive controls to toggle the display of various features (lines, scatter plots) on and off. This opens up new possibilities for interpreting data and data analysis techniques in a visual, graphical, interactive way.
 
+### Low language reliance
+
 Desmos can enhance learning experiences for students in physics and math because it allows students to immediately see the effect of changing variables in equations, without having to do a pen-and-paper calculation or even type in new values. It decreases reliance on language for conveying mathematical concepts. For example, understanding the English sentence “when the slope m is larger, the line is more steep” requires far more language knowledge than adjusting a slider upward and seeing the line on the screen change. This may be helpful for MLL students, or students who struggle to interpret spoken or written instructions in general.
+
+### Multiple means of engagement, representation, and action
 
 The app provides multiple means of engagement, representation, and action because it links together multiple ways of thinking about math: 
 
