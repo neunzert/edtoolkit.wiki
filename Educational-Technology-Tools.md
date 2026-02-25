@@ -1,2 +1,2 @@
 - https://listeningtowaves.com/oscilloscopeinfo
-- [[Desmos]]
+- [[Desmos|Desmos Graphing Calculator]]
