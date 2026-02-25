@@ -1,1 +1,2 @@
-https://listeningtowaves.com/oscilloscopeinfo
+- https://listeningtowaves.com/oscilloscopeinfo
+- [[Desmos]]
