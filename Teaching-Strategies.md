@@ -24,8 +24,10 @@ Harvard University (n.d.) _Flipped Classroom_. The Derek Bok Center for Teaching
 
 Kahoot (n.d.) Make learning awesome. Retrieved from: (https://kahoot.com/. 
 
-McCarthy, J. (December 13, 2021). __Using Gamification to Ignite Student Learning__Retrieved from:https://www.edutopia.org/article/using-gamification-ignite-student-learning/
+McCarthy, J. (December 13, 2021).Using Gamification to Ignite Student Learning. Edutopia. Retrieved from:https://www.edutopia.org/article/using-gamification-ignite-student-learning/
 
 NASA (n.d.) Cosmic Times Lesson Plans. Imagine the Universe. Retrieved from:https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html 
 
 Minecraft (n.d.) Physical Education. Minecraft Education. Retrieved from:https://education.minecraft.net/en-us/resources/science/physics
+
+Wolpert, H. (August, 11,2016). What the Heck is Inquiry_Based Learning? Edutopia. Retrieved from: https://www.edutopia.org/article/blog-what-heck-inquiry-based-learning-heather-wolpert-gawron/
