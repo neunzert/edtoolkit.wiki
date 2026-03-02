@@ -8,6 +8,6 @@
 **Gamifying Learning**- In this active teaching strategy, teachers provide learning experiences that are noncompetitive play to facilitate learning (McCarthy, 2021).
 
 **References**
-Harvard University (n.d.) Flipped Classroom. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms \ 
+Harvard University (n.d.) _Flipped Classroom_. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms 
 
-McCarthy, J. (December 13, 2021). _Using Gamification to Ignite Student Learning_Retrieved from:https://www.edutopia.org/article/using-gamification-ignite-student-learning/
+McCarthy, J. (December 13, 2021). __Using Gamification to Ignite Student Learning__Retrieved from:https://www.edutopia.org/article/using-gamification-ignite-student-learning/
