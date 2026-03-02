@@ -4,3 +4,8 @@
 -**Videos** (like Youtube videos). Recommendations for great Physics channels include Flipping Physics (https://www.youtube.com/@FlippingPhysics)  \
 -**articles**-organizations like NASA have great science and physics articles geared for K-12. The following link contains lesson plans created by NASA that include accompanying articles and resources (https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html)   \
 -**Textbook readings**- Many physics textbooks are available and type of textbook used will depend on school district.
+
+**Gamifying Learning**- In this active teaching strategy, teachers provide learning experiences that are noncompetitive play to facilitate learning (McCarthy, 2021).
+
+**References**
+McCarthy, J. (December 13, 2021). _Using Gamification to Ignite Student Learning_Retrieved from:[ ](https://www.edutopia.org/article/using-gamification-ignite-student-learning/)__
