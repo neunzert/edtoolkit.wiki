@@ -26,10 +26,11 @@ This teaching strategy is about facilitating student curiosity through 4 steps t
 
 Resources for Inquiry-Based Learning:
 
+-Phet simulations can be used for Inquiry-Based Learning. Teacher can provide students with a link of a simulation and have students develop and explore a question based on their interaction with the physics-related simulation.
 
 ## Collaborative Learning:
 
-This learning strategy involves students working with each other in small groups in class to deepen their understanding of course content through discussion and problem-solving activities.
+This learning strategy involves students working with each other in small groups in class to deepen their understanding of course content through discussion and problem-solving activities (Cornell University, n.d.).
 
 Resources for collaborative learning:
 
