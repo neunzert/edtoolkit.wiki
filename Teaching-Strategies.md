@@ -8,7 +8,7 @@
 -**Textbook readings**- Many physics textbooks are available and type of textbook used will depend on school district.
 
 ## Gamifying Learning
- In this active teaching strategy, teachers provide learning experiences that are noncompetitive play to facilitate learning (McCarthy, 2021).\
+ In this active teaching strategy, teachers provide learning experiences that are noncompetitive play to facilitate learning (McCarthy, 2021).
 
 **Resources for Gamification**
 
@@ -26,6 +26,6 @@ Kahoot (n.d.) Make learning awesome. Retrieved from: (https://kahoot.com/. \
 
 McCarthy, J. (December 13, 2021). __Using Gamification to Ignite Student Learning__Retrieved from:https://www.edutopia.org/article/using-gamification-ignite-student-learning/
 
-NASA (n.d.) Cosmic Times Lesson Plans. Imagine the Universe. Retrieved from:https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html \
+NASA (n.d.) Cosmic Times Lesson Plans. Imagine the Universe. Retrieved from:https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html 
 
 Minecraft (n.d.) Physical Education. Minecraft Education. Retrieved from:https://education.minecraft.net/en-us/resources/science/physics
