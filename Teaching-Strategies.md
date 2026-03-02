@@ -8,4 +8,4 @@
 **Gamifying Learning**- In this active teaching strategy, teachers provide learning experiences that are noncompetitive play to facilitate learning (McCarthy, 2021).
 
 **References**
-McCarthy, J. (December 13, 2021). _Using Gamification to Ignite Student Learning_Retrieved from:[ ](https://www.edutopia.org/article/using-gamification-ignite-student-learning/)__
+McCarthy, J. (December 13, 2021). _Using Gamification to Ignite Student Learning_Retrieved from:(https://www.edutopia.org/article/using-gamification-ignite-student-learning/)__
