@@ -22,7 +22,16 @@ This teaching strategy is about facilitating student curiosity through 4 steps t
 1. Students develop questions- You as an educator have guided them in creating a problem statement.
 2. Give students class time to research the topic and the educator will model methods of researching
 3. Have students present what they learned in some kind of artifact
-4. Have students reflect on the process of researching their topic and what did and din't work for them
+4. Have students reflect on the process of researching their topic and what did and didn't work for them (Wolpert, 2016).
+
+Resources for Inquiry-Based Learning:
+
+
+## Collaborative Learning:
+
+This learning strategy involves students working with each other in small groups in class to deepen their understanding of course content through discussion and problem-solving activities.
+
+Resources for collaborative learning:
 
 ## References
 Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: https://www.youtube.com/@FlippingPhysics
