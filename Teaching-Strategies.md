@@ -10,7 +10,7 @@
 ## Gamifying Learning
  In this active teaching strategy, teachers provide learning experiences that are noncompetitive play to facilitate learning (McCarthy, 2021).\
 
-**Resources for Gamification: **\
+**Resources for Gamification**\
 
 -Minecraft: there are several Physics related activities built into Minecraft including a world where students can build roller coasters to explore conservation of energy principles and another world for students to explore projectile motion (https://education.minecraft.net/en-us/resources/science/physics)
 
