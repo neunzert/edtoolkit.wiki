@@ -36,7 +36,7 @@ Types of Physics-related activities for collaborative learning:
 -Labs
 -Projects (mouse trap car, wooden bridge design, egg drop experiment)
 
-Resources for collaborative learning: \
+Resources for collaborative learning: 
 
 -The following link contains many links for lesson plan ideas that include collaborative projects like the mouse trap car and designing a wooden bridge. (https://www.teachengineering.org/curriculum/browse?subjectArea=Physics)
 
