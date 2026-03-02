@@ -8,7 +8,7 @@
 **Gamifying Learning**- In this active teaching strategy, teachers provide learning experiences that are noncompetitive play to facilitate learning (McCarthy, 2021).
 
 **References**\
-Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: (https://www.youtube.com/@FlippingPhysics) \
+Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: (https://www.youtube.com/@FlippingPhysics) 
 
 Harvard University (n.d.) _Flipped Classroom_. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms 
 
