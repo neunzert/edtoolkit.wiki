@@ -12,12 +12,17 @@
 
 **Resources for Gamification**
 
--Minecraft: there are several Physics related activities built into Minecraft including a world where students can build roller coasters to explore conservation of energy principles and another world for students to explore projectile motion (https://education.minecraft.net/en-us/resources/science/physics)
+-Minecraft: there are several Physics related activities built into Minecraft including a world where students can build roller coasters to explore conservation of energy principles and another world for students to explore projectile motion (https://education.minecraft.net/en-us/resources/science/physics) \
+
+-Kahoot: Is an online game-based learning platform. Teachers can make quizzes that learners can access via a web browser or the app. Students can customize their characters, and the app keeps track of the "winner", so this provides some gamification and friendly competition. 
+https://kahoot.com/.  \
 
 **References**\
 Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: https://www.youtube.com/@FlippingPhysics
 
-Harvard University (n.d.) _Flipped Classroom_. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms 
+Harvard University (n.d.) _Flipped Classroom_. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms \
+
+Kahoot (n.d.) Make learning awesome. Retrieved from: (https://kahoot.com/. \
 
 McCarthy, J. (December 13, 2021). __Using Gamification to Ignite Student Learning__Retrieved from:https://www.edutopia.org/article/using-gamification-ignite-student-learning/
 
