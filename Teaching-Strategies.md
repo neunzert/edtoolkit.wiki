@@ -16,8 +16,13 @@
 
 -Kahoot: Is an online game-based learning platform. Teachers can make quizzes that learners can access via a web browser or the app. Students can customize their characters, and the app keeps track of the "winner", so this provides some gamification and friendly competition. 
 https://kahoot.com/.  
-
-**References**\
+## Inquiry-Based Learning 
+This teaching strategy is about facilitating student curiosity through 4 steps that include:
+1. Students develop questions- You as an educator have guided them in creating a problem statement.
+2. Give students class time to research the topic and the educator will model methods of researching
+3. Have students present what they learned in some kind of artifact
+4. Have students reflect on the process of researching their topic and what did and din't work for them
+## References\
 Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: https://www.youtube.com/@FlippingPhysics
 
 Harvard University (n.d.) _Flipped Classroom_. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms 
