@@ -15,10 +15,12 @@
 -Minecraft: there are several Physics related activities built into Minecraft including a world where students can build roller coasters to explore conservation of energy principles and another world for students to explore projectile motion (https://education.minecraft.net/en-us/resources/science/physics)
 
 **References**\
-Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: (https://www.youtube.com/@FlippingPhysics) 
+Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: https://www.youtube.com/@FlippingPhysics
 
 Harvard University (n.d.) _Flipped Classroom_. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms 
 
 McCarthy, J. (December 13, 2021). __Using Gamification to Ignite Student Learning__Retrieved from:https://www.edutopia.org/article/using-gamification-ignite-student-learning/
 
-NASA (n.d.) Cosmic Times Lesson Plans. Imagine the Universe. Retrieved from:(https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html)
+NASA (n.d.) Cosmic Times Lesson Plans. Imagine the Universe. Retrieved from:https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html \
+
+Minecraft (n.d.) Physical Education. Minecraft Education. Retrieved from:https://education.minecraft.net/en-us/resources/science/physics
