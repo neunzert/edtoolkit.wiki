@@ -32,7 +32,12 @@ Resources for Inquiry-Based Learning:
 
 This learning strategy involves students working with each other in small groups in class to deepen their understanding of course content through discussion and problem-solving activities (Cornell University, n.d.).
 
+Types of Physics-related activities for collaborative learning:
+-Labs
+-Projects (mouse trap car, wooden bridge design, egg drop experiment)
+
 Resources for collaborative learning:
+-The following link contains many links for lesson plan ideas that include projects like the mouse trap car and designing a wooden bridge. (https://www.teachengineering.org/curriculum/browse?subjectArea=Physics)
 
 ## References
 Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: https://www.youtube.com/@FlippingPhysics
@@ -46,5 +51,7 @@ McCarthy, J. (December 13, 2021).Using Gamification to Ignite Student Learning. 
 NASA (n.d.) Cosmic Times Lesson Plans. Imagine the Universe. Retrieved from:https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html 
 
 Minecraft (n.d.) Physical Education. Minecraft Education. Retrieved from:https://education.minecraft.net/en-us/resources/science/physics
+
+Teach Engineering (n.d.) Browse K-12 STEM Curriculum. Retrieved from: https://www.teachengineering.org/curriculum/browse?subjectArea=Physics
 
 Wolpert, H. (August, 11,2016). What the Heck is Inquiry_Based Learning? Edutopia. Retrieved from: https://www.edutopia.org/article/blog-what-heck-inquiry-based-learning-heather-wolpert-gawron/
