@@ -33,12 +33,14 @@ Resources for Inquiry-Based Learning:
 This learning strategy involves students working with each other in small groups in class to deepen their understanding of course content through discussion and problem-solving activities (Cornell University, n.d.).
 
 Types of Physics-related activities for collaborative learning:
--Labs
--Projects (mouse trap car, wooden bridge design, egg drop experiment)
+
+- Labs
+- Projects (mouse trap car, wooden bridge design, egg drop experiment)
 
 Resources for collaborative learning: 
 
--The following link contains many links for lesson plan ideas that include collaborative projects like the mouse trap car and designing a wooden bridge. (https://www.teachengineering.org/curriculum/browse?subjectArea=Physics)
+- [[[Pivot Interactives]] can be [[used with collaborative learning|Pivot Interactives#collaborative learning]], as students (usually in pairs) work through a lab activity and discuss together 
+- The following link contains many links for lesson plan ideas that include collaborative projects like the mouse trap car and designing a wooden bridge. (https://www.teachengineering.org/curriculum/browse?subjectArea=Physics)
 
 ## References
 Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: https://www.youtube.com/@FlippingPhysics
