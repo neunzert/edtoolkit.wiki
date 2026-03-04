@@ -2,7 +2,7 @@
 
 ## Overview and rationale for use
 
-Pivot is platform for doing online science labs. A Pivot activity consists of the following elements:
+[Pivot](https://www.pivotinteractives.com/) is platform for doing online science labs. A Pivot activity consists of the following elements:
 
 - A video of an experiment, usually in slow motion to allow for precise measurements. The video can be advanced frame by frame.
 - A set of virtual tools, including:
