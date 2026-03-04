@@ -2,4 +2,4 @@
 - [[Desmos Graphing Calculator]]
 - [[Pivot Interactives]]
 - Phet tutorial:(https://www.youtube.com/watch?v=KMCTSdUyjBE)
-- [[Vertical non-permanent surfaces]]
+- [[Vertical nonpermanent surfaces]]
