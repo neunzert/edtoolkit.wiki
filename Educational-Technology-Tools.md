@@ -1,5 +1,8 @@
-- https://listeningtowaves.com/oscilloscopeinfo
+## Tool recommendations
 - [[Desmos Graphing Calculator]]
+- [[PhET Simulations]]
 - [[Pivot Interactives]]
-- Phet tutorial:(https://www.youtube.com/watch?v=KMCTSdUyjBE)
 - [[Vertical nonpermanent surfaces]]
+
+## Other links
+- https://listeningtowaves.com/oscilloscopeinfo
