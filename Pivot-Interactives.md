@@ -1,0 +1,50 @@
+# Tool recommendation: Pivot Interactives
+
+## Overview and rationale for use
+
+Pivot is platform for doing online science labs. A Pivot activity consists of the following elements:
+
+- A video of an experiment, usually in slow motion to allow for precise measurements. The video can be advanced frame by frame.
+- A set of virtual tools, including:
+    - a timer that advances with the video, and can be zeroed at any frame.
+    - a meter stick with a transparent background, correctly scaled to the physical dimensions of the experiment.
+    - a protractor with a transparent background, which can be rotated and scaled.
+- A set of questions, which can take a variety of forms, including:
+    - numerical answer
+    - multiple choice
+    - free response (written)
+    - drag-and-drop / drop-down templates for constructing equations and free-body diagrams
+    - data tables, with formula columns and data columns
+    - plots and graphs, which can be linked to data tables, and which include basic curve fitting functionality
+
+Pivot provides a large library of activities, which can be edited and remixed by teachers. Teachers can also create their own activities from scratch.
+
+## Increasing access to high-quality lab activities at low cost
+
+Pivot allows students and teachers to study experiments that they do not have access to in the actual classroom. Physical lab equipment is often expensive, sometimes delicate, and time-intensive to set up, making it difficult for many teachers to maintain class sets of supplies for a wide variety of labs. Schools with fewer resources may find it more difficult to support high-quality labs. By contrast, Pivot is relatively inexpensive and provides access to a wide array of experiments.
+
+However, since Pivot is online, it does require a computer and an internet connection to use. It should be used in cases where all students have access to a computer.
+
+## Flexible labs that involve reasoning with real data
+
+Online labs are a great way to prove make-up options for students who've had to miss school, but online labs are often seriously limited: either because they are simulations and don't have the messiness of real data, or because students are using data tables collected by someone else and can't reason about how the data was gathered. Pivot gets around both of these issues. Students measure lengths, times, and angles on Pivot in much the same way that they would measure such quantities in real life. This means students can practice a wide variety of lab skills even as an online make-up or alternative option. For students who have to be absent from class often (e.g. due to chronic illness), this can be an important way to stay on track with peers.
+
+## Collaborative learning
+
+Pivot labs work well in pairs. They can even be assigned to pairs (or groups), in which case both students can manipulate the same videos, tools, and question interface. Whether officially working together or not, Pivot labs tend to spark a lot of discussion, just as a physical lab does.
+
+## Instant feedback
+
+For auto-gradable questions (numerical, multiple choice, etc), students can get instant feedback on their work. Furthermore, specific hints can be associated with specific kinds of answers. For example, if a student is asked to calculate a mass and enters "1,234 kg" when they should have entered "1.234 kg", a hint can be provided to suggest that the student might have done a unit conversion wrong. Many of the Pivot library items already have such hints included, and teachers can add their own.
+
+## Issues to consider
+
+### Lack of true hands-on experience
+
+### Frustration due to low tolerance on auto-graded questions
+
+### Distraction
+
+### Student privacy
+
+Students and instructors do need an account to access Pivot. This is typically done by linking an existing class roster to Pivot through Canvas or other means. Pivot's FAQ on middle school access states that they are COPPA compliant, and that "If you are an Institution or an Instructor from an Institution, you represent and warrant that you have the authority to provide consent on behalf of parents for us to collect and use information from students [...]". In other words, the responsibility is on instructors and schools to manage student & parental consent.
