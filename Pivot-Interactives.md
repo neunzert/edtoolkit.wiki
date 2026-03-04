@@ -37,13 +37,24 @@ Pivot labs work well in pairs. They can even be assigned to pairs (or groups), i
 
 For auto-gradable questions (numerical, multiple choice, etc), students can get instant feedback on their work. Furthermore, specific hints can be associated with specific kinds of answers. For example, if a student is asked to calculate a mass and enters "1,234 kg" when they should have entered "1.234 kg", a hint can be provided to suggest that the student might have done a unit conversion wrong. Many of the Pivot library items already have such hints included, and teachers can add their own.
 
+## Slow motion and replay
+
+Many physics phenomena happen quickly-- sometimes too quickly to track by eye. For example, if a rubber ball is thrown at a wall, the collision is over in a fraction of a second. However, by studying a slow-motion video of the collision, students can see and interact with new and different parts of the phenomenon. For example, a student can track the center of mass of the ball during the collision, noticing how it continues to move even after the edge of the ball comes in contact with the wall. This is extremely useful in reasoning about impulse and its relationship to force, time, and momentum. Therefore, Pivot isn't limited to replacing physical labs-- sometimes, it can be used to go beyond the constraints of a physical lab.
+
 ## Issues to consider
 
 ### Lack of true hands-on experience
 
-### Frustration due to low tolerance on auto-graded questions
+Not all aspects of a hands-on lab can be replicated through video, even with virtual tools provided. For example, students miss out on the experience of setting up the lab, calibrating instruments, making design decisions, and some problem solving about how to improve the lab.
 
-### Distraction
+### Work not shown
+
+Showing one's work is a key part of physics, and an important way of documenting one's reasoning so that it can be remembered and referenced later. Pivot can discourage students from working their ideas out on paper, because it puts their focus on the computer instead. Anecdotally, this results in students trying to do algebra in their head far more often than if they're holding a worksheet, and makes it much harder for teachers to understand student reasoning while circulating around the class.
+
+### Screen fatigue and distraction
+
+Many Pivot labs take a long time to complete. Students who are already looking at a screen for many hours each day may start to get tired or frustrated. It's also very tempting to open another browser tab and shift focus away from Pivot. By contrast, physically moving to a lab station and manipulating equipment can re-focus students and cut down on distractions.
+
 
 ### Student privacy
 
