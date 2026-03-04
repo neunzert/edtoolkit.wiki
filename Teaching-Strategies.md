@@ -3,22 +3,24 @@
  In this teaching approach, students are given information to review about a topic at home to free up more time during class  for higher level thinking (Harvard University, n.d.). In this approach, teachers must find resources and topics for students to interact with at home. The advantages of this approach are that it allows for students to learn at their own pace and it provides for flexibility in student learning. 
 
 **Types of resources to use for flipped classroom**:\
--**Videos** (like Youtube videos). Recommendations for great Physics channels include Flipping Physics (https://www.youtube.com/@FlippingPhysics)  \
--**articles**-organizations like NASA have great science and physics articles geared for K-12. The following link contains lesson plans created by NASA that include accompanying articles and resources (https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html)   \
--**Textbook readings**- Many physics textbooks are available and type of textbook used will depend on school district.
+
+- **Videos** (like Youtube videos). Recommendations for great Physics channels include Flipping Physics (https://www.youtube.com/@FlippingPhysics)  \
+- **articles**-organizations like NASA have great science and physics articles geared for K-12. The following link contains lesson plans created by NASA that include accompanying articles and resources (https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html)   \
+- **Textbook readings**- Many physics textbooks are available and type of textbook used will depend on school district.
 
 ## Gamifying Learning
  In this active teaching strategy, teachers provide learning experiences that are noncompetitive play to facilitate learning (McCarthy, 2021).
 
 **Resources for Gamification**
 
--Minecraft: there are several Physics related activities built into Minecraft including a world where students can build roller coasters to explore conservation of energy principles and another world for students to explore projectile motion (https://education.minecraft.net/en-us/resources/science/physics) 
+- Minecraft: there are several Physics related activities built into Minecraft including a world where students can build roller coasters to explore conservation of energy principles and another world for students to explore projectile motion (https://education.minecraft.net/en-us/resources/science/physics) 
 
--Kahoot: Is an online game-based learning platform. Teachers can make quizzes that learners can access via a web browser or the app. Students can customize their characters, and the app keeps track of the "winner", so this provides some gamification and friendly competition. 
+- Kahoot: Is an online game-based learning platform. Teachers can make quizzes that learners can access via a web browser or the app. Students can customize their characters, and the app keeps track of the "winner", so this provides some gamification and friendly competition. 
 https://kahoot.com/.  
 
 ## Inquiry-Based Learning 
 This teaching strategy is about facilitating student curiosity through 4 steps that include:
+
 1. Students develop questions- You as an educator have guided them in creating a problem statement.
 2. Give students class time to research the topic and the educator will model methods of researching
 3. Have students present what they learned in some kind of artifact
@@ -26,7 +28,7 @@ This teaching strategy is about facilitating student curiosity through 4 steps t
 
 Resources for Inquiry-Based Learning:
 
--Phet simulations can be used for Inquiry-Based Learning. Teacher can provide students with a link of a simulation and have students develop and explore a question based on their interaction with the physics-related simulation.
+- Phet simulations can be used for Inquiry-Based Learning. Teacher can provide students with a link of a simulation and have students develop and explore a question based on their interaction with the physics-related simulation.
 
 ## Collaborative Learning:
 
@@ -39,7 +41,7 @@ Types of Physics-related activities for collaborative learning:
 
 Resources for collaborative learning: 
 
-- [[[Pivot Interactives]] can be [[used with collaborative learning|Pivot Interactives#collaborative learning]], as students (usually in pairs) work through a lab activity and discuss together 
+- [[Pivot Interactives]] can be [[used with collaborative learning|Pivot Interactives#collaborative learning]], as students (usually in pairs) work through a lab activity and discuss together 
 - The following link contains many links for lesson plan ideas that include collaborative projects like the mouse trap car and designing a wooden bridge. (https://www.teachengineering.org/curriculum/browse?subjectArea=Physics)
 
 ## References
