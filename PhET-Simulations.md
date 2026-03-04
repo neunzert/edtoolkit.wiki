@@ -1,4 +1,4 @@
-# Tool Recommendation: Phet Simulation
+# Tool Recommendation: PhET Simulation
 
 ## Overview and rationale for use
 
