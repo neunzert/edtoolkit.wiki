@@ -5,7 +5,7 @@
 **Types of resources to use for flipped classroom**:
 
 - **Videos** (like Youtube videos). Recommendations for great Physics channels include Flipping Physics (https://www.youtube.com/@FlippingPhysics)  
-- **articles**-organizations like NASA have great science and physics articles geared for K-12. The following link contains lesson plans created by NASA that include accompanying articles and resources (https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html)   \
+- **articles**-organizations like NASA have great science and physics articles geared for K-12. The following link contains lesson plans created by NASA that include accompanying articles and resources (https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html)   
 - **Textbook readings**- Many physics textbooks are available and type of textbook used will depend on school district.
 
 ## Gamifying Learning
