@@ -7,3 +7,7 @@ This page is an index of various UDL and differentiation topics mentioned across
 # Visual accessibility
 
 - [[Desmos|Desmos graphing calculator]] has a variety of [[options for visual accessibility|Desmos graphing calculator#visual]] for graphing data and functions.
+
+# References
+
+CAST (2024). CAST Universal Design for Learning Guidelines version 3.0. Retrieved from https://udlguidelines.cast.org
