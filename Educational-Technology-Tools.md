@@ -1,4 +1,5 @@
 ## Tool recommendations
+- [[Canvas]]
 - [[Desmos Graphing Calculator]]
 - [[PhET Simulations]]
 - [[Pivot Interactives]]
