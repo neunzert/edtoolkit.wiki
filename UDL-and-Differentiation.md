@@ -5,6 +5,9 @@ The three principles of UDL guidelines are Multiple Means of Engagement, Represe
 # Multiple Means of Engagement
 
 The principle of multiple means of engagement is the idea of creating different ways that students can engage in your class, which includes designing different options for welcoming student interests, sustaining effort and persistence, and emotional capacity.
+
+## Ways to Design Different options for Welcoming Student Interests
+
 # Language accessibility
 
 - [[Desmos|Desmos graphing calculator]] is a tool for mathematical reasoning with relatively [[low reliance on English language fluency|Desmos graphing calculator#low language reliance]].
