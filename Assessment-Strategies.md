@@ -32,4 +32,4 @@ In a physics classroom, an educator can facilitate the building and designing of
 For the egg drop apparatus, students are designing a device that use the principles of impulse to protect their egg from a drop. The principles of impulse that apply here are that an increase of the time of impact in a collision will decrease the forces during the collision for the same change in momentum.
 The mouse trap car exemplifies the concept of conservation of energy by demonstrating energy conversions.
 The Cartesian diver demonstrates the concept of buoyancy, density, and Boyle's Law.
-The following resource contains many different examples of hands-on physics demonstrations and activities.[ ](https://www.lsop.colostate.edu/lesson-plans-guides/)
+The following resource contains many different examples of hands-on physics demonstrations and activities. https://www.lsop.colostate.edu/lesson-plans-guides/
