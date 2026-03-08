@@ -34,6 +34,12 @@ Another barrier and limitation to the use of PhET in class is that it relies on 
 
 ### Differentiated Instruction
 
+As an educator, you can make an educator PhET account that enables you to access pre-made teacher activities. These are sorted by difficulty (K5, MS, HS, UNI), setting, activity type, and duration. Teachers can choose between these teacher activities and differentiate learning by giving students different activities for the same simulation based on their knowledge and skill level. Alternatively, teachers can give all students the same activity with extension opportunities for students that want to further challenge themselves. Teachers can also leverage AI to generate differentiated activities based on the simulation. Tips for generating PhET activities with AI is to input the following data into the AI prompt:
+* learning objectives
+* standards associated
+* basic functionalities of the simulation
+* equations that you want to integrate into the activity
+* ways that you want activities differentiated (language differentiation or use of math-heavy computations, etc)
 
 ## Privacy and digital literacy
 
