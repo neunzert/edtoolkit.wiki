@@ -6,7 +6,9 @@ The three principles of UDL guidelines are Multiple Means of Engagement, Represe
 
 The principle of multiple means of engagement is the idea of creating different ways that students can engage in your class, which includes designing different options for welcoming student interests, sustaining effort and persistence, and emotional capacity.
 
-## Ways to Design Different options for Welcoming Student Interests
+The principle of multiple means of representation is that fact that students will vary in how they perceive and make meaning of the information from your class.
+
+The principle of action and expression revolves around how learners vary in how they approach and express their learning.
 
 # Language accessibility
 
