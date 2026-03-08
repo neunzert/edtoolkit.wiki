@@ -1,5 +1,10 @@
 This page is an index of various UDL and differentiation topics mentioned across this project, organized by theme.
 
+The three principles of UDL guidelines are Multiple Means of Engagement, Representation, and Action & Expression.
+
+# Multiple Means of Engagement
+
+The principle of multiple means of engagement is the idea of creating different ways that students can engage in your class, which includes designing different options for welcoming student interests, sustaining effort and persistence, and emotional capacity.
 # Language accessibility
 
 - [[Desmos|Desmos graphing calculator]] is a tool for mathematical reasoning with relatively [[low reliance on English language fluency|Desmos graphing calculator#low language reliance]].
