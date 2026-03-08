@@ -2,7 +2,7 @@ This page is an index of various UDL and differentiation topics mentioned across
 
 The three principles of UDL guidelines are Multiple Means of Engagement, Representation, and Action & Expression.
 
-# Multiple Means of Engagement
+### Multiple Means of Engagement
 
 The principle of multiple means of engagement is the idea of creating different ways that students can engage in your class, which includes designing different options for welcoming student interests, sustaining effort and persistence, and emotional capacity.
 
