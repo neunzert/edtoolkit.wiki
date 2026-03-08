@@ -8,10 +8,14 @@ Assessment is a critical area to incorporate UDL (Universal Design of Learning) 
 
 ### Numerical answer
 
+There are many programs that can auto-assess a numerical answer. One such example is the Learning Management System of Canvas. In Canvas, quizzes can be made that students can assess online, and the quiz will immediately give students a score after they submit.
+
 ### Multiple choice
 
+Multiple choice questions can be assessed via Scantron or these questions can also be auto-assessed through Canvas quizzes.
 ## Responses that cannot be auto-assessed
 
+These responses require the educator to look at or listen to the responses of the students. These types of assessments require the educator to provide feedback to the student.
 ### Written work (mathematics)
 
 ### Written work (words)
@@ -23,3 +27,9 @@ Assessment is a critical area to incorporate UDL (Universal Design of Learning) 
 ### Spoken reasoning
 
 ### Physical objects built/designed
+
+In a physics classroom, an educator can facilitate the building and designing of many different types of objects that represent a key concept in Physics. A few that come quickly to mind are an Egg drop apparatus, a mouse-trap car, or a Cartesian Diver.
+For the egg drop apparatus, students are designing a device that use the principles of impulse to protect their egg from a drop. The principles of impulse that apply here are that an increase of the time of impact in a collision will decrease the forces during the collision for the same change in momentum.
+The mouse trap car exemplifies the concept of conservation of energy by demonstrating energy conversions.
+The Cartesian diver demonstrates the concept of buoyancy, density, and Boyle's Law.
+The following resource contains many different examples of hands-on physics demonstrations and activities.[ ](https://www.lsop.colostate.edu/lesson-plans-guides/)
