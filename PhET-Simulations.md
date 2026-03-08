@@ -28,9 +28,12 @@ PhET helps create many different opportunities for students in the area of actio
 
 ## Teaching considerations and limitations
 
-### Visual
+Teaching considerations mostly involve the idea that students will need scaffolding and support from the teacher in the basics of interacting with the app. Not all of the simulations are inherently intuitive to work with, so educators need to spend some time interacting with the app themselves before introducing it to students, so that the teacher can give the students an overview of the simulation that highlights the potential pitfalls a student can make. For example, in my recent use of the circuits simulation, I found that many students struggled with short circuiting their circuits because they were accidentally connecting the wires to the same terminal of the lightbulb. It can be difficult to tell that you are connecting your wires to the same terminal in this simulation, so it is helpful to be aware that this is a common mistake students will make so that you can give your students a heads up about this feature.
 
-### Differentiated instruction
+Another barrier and limitation to the use of PhET in class is that it relies on students having a device that can run the simulations and to have their device charged and present in class. However, there are few barriers overall since PhET simulations can be run on many different platforms including iPads, Chromebooks, PCs, Macs, and Linux systems.
+
+### Differentiated Instruction
+
 
 ## Privacy and digital literacy
 
