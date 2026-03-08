@@ -30,6 +30,12 @@ These responses require the educator to look at or listen to the responses of th
 
 In a physics classroom, an educator can facilitate the building and designing of many different types of objects that represent a key concept in Physics. A few that come quickly to mind are an Egg drop apparatus, a mouse-trap car, or a Cartesian Diver.
 For the egg drop apparatus, students are designing a device that use the principles of impulse to protect their egg from a drop. The principles of impulse that apply here are that an increase of the time of impact in a collision will decrease the forces during the collision for the same change in momentum.
+
 The mouse trap car exemplifies the concept of conservation of energy by demonstrating energy conversions.
 The Cartesian diver demonstrates the concept of buoyancy, density, and Boyle's Law.
 The following resource contains many different examples of hands-on physics demonstrations and activities. https://www.lsop.colostate.edu/lesson-plans-guides/
+
+# References
+
+Little Shop of Physics (n.d.). Lesson Plans and Guides- Little Shop of Physics. Colorado State University. Retrieved from:https://www.lsop.colostate.edu/lesson-plans-guides/
+
