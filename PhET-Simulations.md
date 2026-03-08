@@ -43,4 +43,10 @@ As an educator, you can make an educator PhET account that enables you to access
 
 ## Privacy and digital literacy
 
-### Digital literacy divide
+The application is free and does not require students to input any information to access the simulations.
+
+## Digital Divide
+
+On one side of the digital divide, teachers might incorporate this app to be viewed passively by students. For example, the teacher merely projects their screen where they take the students through the simulation as they passively observe.
+
+On the other side of the divide, teachers are fostering an environment where students are actively interacting and engaging with the simulations. 
