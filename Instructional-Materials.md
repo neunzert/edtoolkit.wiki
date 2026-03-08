@@ -1,5 +1,6 @@
 The first key piece of instructional materials is having a system in place to keep your materials organized and accessible to students. This starts with a Learning Management System like [[Canvas]], which is the LMS familiar to the authors.
 
+## Instructional Materials for Direct Instruction
 In Physics, direct, explicit instruction for modeling problem solving is extremely important. In order to execute this kind of direct instruction, a couple different types of instructional materials are useful:
 * a lecture PowerPoint is useful to create some structure for the lesson and provide notes for the students to follow along 
 * Scaffolds for students that include vital references like an equation sheet, the meanings of different prefixes (ie, kilo versus nano), keys for the meanings of variables their associated units
@@ -7,4 +8,7 @@ In Physics, direct, explicit instruction for modeling problem solving is extreme
 * [[Vertical nonpermanent surfaces]] for the teacher to model how to work the example problems
 * Additional practice problems for students to work through in groups or independently
 * Detailed walk-throughs of how to do specific types of problems that are solved using foundational physics laws like Newton's second law, Conservation of Energy, or Conservation of Momentum.
+* Practice quizzes for students to continue practicing the material that give immediate feedback ([[Canvas]] is a good place to post these)
 
+## Instructional Materials for Lab Activities
+Labs are another critical component of a Physics class, and the materials needed are going to vary depending on the type of lab. Most high school Physics classes should begin with some kind of unit on Kinematics, also known as the study of motion. Some critical pieces of lab equipment for a kinematics lab would include a track system, roller carts, a Photogate sensor, and some kind of graphing analysis application like Vernier.
