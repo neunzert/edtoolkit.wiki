@@ -4,7 +4,7 @@ Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: https:/
 
 Harvard University (n.d.) Flipped Classroom. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms
 
-Kahoot (n.d.) Make learning awesome. Retrieved from: (https://kahoot.com/.
+Kahoot (n.d.) Make learning awesome. Retrieved from: https://kahoot.com/.
 
 Little Shop of Physics (n.d.). Lesson Plans and Guides- Little Shop of Physics. Colorado State University. Retrieved from:https://www.lsop.colostate.edu/lesson-plans-guides/
 
