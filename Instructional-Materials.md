@@ -21,4 +21,5 @@ The basic components of these instructional materials will include:
 * A lab procedure with step by step instructions of how to carry out the activity/ experiment
 * Lab safety requirements if they are applicable. This could include a lab safety contract that students and their parents have to sign at the beginning of the term
 * A data table or some other way to organize the data that students record from the lab
+* Students could plot and analyze data using a tool like [[Desmos graphing calculator]]
 * Follow up questions that assess student knowledge on the physics concepts included in the lab
