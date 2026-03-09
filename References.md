@@ -14,6 +14,8 @@ Minecraft (n.d.) Physical Education. Minecraft Education. Retrieved from:https:/
 
 NASA (n.d.) Cosmic Times Lesson Plans. Imagine the Universe. Retrieved from:https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html
 
+PhET Interactive Simulations (2026). Simulations. University of Colorado. Retrieved from: https://phet.colorado.edu/en/simulations/filter?subjects=physics&type=html
+
 Teach Engineering (n.d.) Browse K-12 STEM Curriculum. Retrieved from: https://www.teachengineering.org/curriculum/browse?subjectArea=Physics
 
 Wolpert, H. (August, 11,2016). What the Heck is Inquiry_Based Learning? Edutopia. Retrieved from: https://www.edutopia.org/article/blog-what-heck-inquiry-based-learning-heather-wolpert-gawron/
