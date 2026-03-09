@@ -7,6 +7,7 @@
 - **Videos** (like Youtube videos). Recommendations for great Physics channels include Flipping Physics (https://www.youtube.com/@FlippingPhysics)  
 - **articles**-organizations like NASA have great science and physics articles geared for K-12. The following link contains lesson plans created by NASA that include accompanying articles and resources (https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html)   
 - **Textbook readings**- Many physics textbooks are available and type of textbook used will depend on school district.
+- [[TED Ed|https://ed.ted.com/]] has short educational videos on a wide range of physics and physical science topics.
 
 ## Gamifying Learning
  In this active teaching strategy, teachers provide learning experiences that are noncompetitive play to facilitate learning (McCarthy, 2021).
