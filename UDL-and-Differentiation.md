@@ -1,6 +1,6 @@
 This page is an index of various UDL and differentiation topics mentioned across this project, organized by theme.
 
-The three principles of UDL guidelines are Multiple Means of Engagement, Representation, and Action & Expression.
+The three principles of UDL guidelines are Multiple Means of Engagement, Representation, and Action & Expression (CAST, 2024).
 
 ### Multiple Means of Engagement
 
@@ -18,6 +18,8 @@ Optimizing relevance comes with connecting Physics to [[real-world phenomena|Tea
 ### Multiple Means of Representation
 
 The principle of multiple means of representation is that students will vary in how they perceive and make meaning of the information from your class.
+
+One of the ways that an educator can increase the ways students' perceive information in their class is through supporting ways for students to customize the display of information. This was seen in the [[PhET simulation]] with how students can alter the settings to alter the visual highlights, add audio sound effects, and change the language.
 
 ### Action & Expression
 
