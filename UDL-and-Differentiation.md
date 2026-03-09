@@ -13,7 +13,7 @@ This is where teachers can consider how to gamify and in Physics, some tools tha
 
 Joy can also be infused with projects and activities since students can usually get excited about building things. 
 
-Optimizing relevance comes with connecting Physics to real-world phenomena. These real-world phenomena can be as simple as referencing them like connecting waves and optics to rainbows or interactions of electric particles in magnetic fields with auroras. Or, real-world phenomena can be used as a question that then ground the rest of the lesson. For example, why does tire pressure go down in the winter with colder temperatures? Or, why is it that the oceans drive climate on Earth? Then to really make the learning relevant, students can examine real-world data that ties to the phenomena. 
+Optimizing relevance comes with connecting Physics to [[real-world phenomena|Teaching Strategies#Phenomenon-based learning]]. These real-world phenomena can be as simple as referencing them like connecting waves and optics to rainbows or interactions of electric particles in magnetic fields with auroras. Or, real-world phenomena can be used as a question that then ground the rest of the lesson. For example, why does tire pressure go down in the winter with colder temperatures? Or, why is it that the oceans drive climate on Earth? Then to really make the learning relevant, students can examine real-world data that ties to the phenomena. 
 
 ### Multiple Means of Representation
 
