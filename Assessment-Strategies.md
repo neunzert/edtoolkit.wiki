@@ -8,15 +8,26 @@ Assessment is a critical area to incorporate UDL (Universal Design of Learning) 
 
 ### Numerical answer
 
-There are many programs that can auto-assess a numerical answer. One such example is the Learning Management System of Canvas. In Canvas, quizzes can be made that students can assess online, and the quiz will immediately give students a score after they submit.
+There are many programs that can auto-assess a numerical answer. One such example is the Learning Management System of [[Canvas]]. Online Canvas quizzes can immediately give students a score after they submit. Another example, for laboratories, is [[Pivot Interactives]].
+
+Checking students' numerical answers is fast and easy, and randomizing the values can help to curb the practice of students copying from each other. However, when students are *only* assessed on their numerical answers, they have no way to get partial credit for their thinking, which can be discouraging. Students also have no little incentive to write down their reasoning, which can build negative habits.
+
+When using auto-assessed numerical responses, it is also important to consider tolerance/precision-- that is, how close to the correct answer do students need to get? If the tolerance is too strict, students may get frustrated or even abandon useful ways of thinking, believing them to be incorrect when the actual issue was a small rounding error. On the other hand, if the tolerance is too lenient, students can do the problem wrong, get an approximately-correct answer by accident, and move forward thinking they have mastered the skill.
+
 
 ### Multiple choice
 
 Multiple choice questions can be assessed via Scantron or these questions can also be auto-assessed through Canvas quizzes.
+
 ## Responses that cannot be auto-assessed
 
 These responses require the educator to look at or listen to the responses of the students. These types of assessments require the educator to provide feedback to the student.
+
 ### Written work (mathematics)
+
+"Showing your work" is a core disciplinary practice in physics and other mathematical sciences. Often, that means showing the mathematical steps taken to solve a problem: setting up equations, algebraic manipulations, "plugging in" numbers in correct units, and dimensional analysis.
+
+Showing your work is a skill, which has to be modeled and guided. It's both a practical method and a form of scientific communication.
 
 ### Written work (words)
 
