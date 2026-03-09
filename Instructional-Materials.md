@@ -26,4 +26,7 @@ The basic components of these instructional materials will include:
 
 ## Instructional Materials for Simulated Lab
 
-Educators could also take advantage of Physics simulations to carry out lab experiments with platforms like [[PhET]]
+Educators could also take advantage of Physics simulations to carry out lab experiments with platforms like [[PhET Simulations]]. Materials that would be needed for a simulated lab using PhET would include:
+* Devices that meet the HTML 5 System requirements to run PhET simulations (iPads, Macs, Chromebooks, etc)
+* An activity sheet must like a lab manual that gives students step-by-step instructions of ways to interact with the simulation. This activity sheet should also include a data table or space for students to record data and follow up questions.
+* There are activity sheets already included on the PhET website for teachers for every simulation. Teachers can choose the activity that is appropriate for their grade level and learning objectives. However, a teacher can also make their own activity sheet.
