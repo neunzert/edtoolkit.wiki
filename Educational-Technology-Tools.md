@@ -6,6 +6,3 @@
 - [[Pivot Interactives]]
 - [[Edpuzzle]]
 - [[Vertical nonpermanent surfaces]]
-
-## Other links
-- https://listeningtowaves.com/oscilloscopeinfo
