@@ -16,6 +16,8 @@ NASA (n.d.) Cosmic Times Lesson Plans. Imagine the Universe. Retrieved from:http
 
 PhET Interactive Simulations (2026). Simulations. University of Colorado. Retrieved from: https://phet.colorado.edu/en/simulations/filter?subjects=physics&type=html
 
+Pivot Interactives (2026). Pivot Interactives [Computer Software]. https://www.pivotinteractives.com/
+
 Teach Engineering (n.d.) Browse K-12 STEM Curriculum. Retrieved from: https://www.teachengineering.org/curriculum/browse?subjectArea=Physics
 
 Wolpert, H. (August, 11,2016). What the Heck is Inquiry_Based Learning? Edutopia. Retrieved from: https://www.edutopia.org/article/blog-what-heck-inquiry-based-learning-heather-wolpert-gawron/
