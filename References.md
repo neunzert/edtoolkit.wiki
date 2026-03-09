@@ -2,7 +2,7 @@ CAST (2024). _CAST Universal Design for Learning Guidelines version 3.0._ Retrie
 
 Edpuzzle (n.d.). *Edpuzzle* [Web application]. https://edpuzzle.com/
 
-Flipping Physics (n.d.). Home[YouTube channel]._ YouTube_. Retrieved from: https://www.youtube.com/@FlippingPhysics
+Flipping Physics (n.d.). Home[YouTube channel]. _YouTube_ . Retrieved from: https://www.youtube.com/@FlippingPhysics
 
 Harvard University (n.d.) Flipped Classroom. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms
 
