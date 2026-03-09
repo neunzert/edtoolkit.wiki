@@ -19,7 +19,11 @@ Optimizing relevance comes with connecting Physics to [[real-world phenomena|Tea
 
 The principle of multiple means of representation is that students will vary in how they perceive and make meaning of the information from your class.
 
-One of the ways that an educator can increase the ways students' perceive information in their class is through supporting ways for students to customize the display of information. This was seen in the [[PhET simulation]] with how students can alter the settings to alter the visual highlights, add audio sound effects, and change the language.
+One of the ways that an educator can increase the ways students' perceive information in their class is through supporting ways for students to customize the display of information. This was seen in the [[PhET Simulations]] with how students can alter the settings to alter the visual highlights, add audio sound effects, and change the language. Similarly, if teachers' effectively post resources on their LMS like [[Canvas]], students also have the chance to customize the information by using text to speech tools or translating materials that are posted. 
+
+Educators can also design multiple ways for the students to perceive information by giving the information in many different formats. For example, teachers can post information in the form of powerpoint slides, visuals, videos, [[PhET Simulations]], and graphic organizers to present the information in different ways for students to perceive.
+
+Additionally, educators can help with student perception by clarifying vocabulary, symbols, and language structures. Physics is a complicated subject because there is a combination of rigorous vocabulary with equations and symbols. For example, equations in Physics are made of many different variables that must be explained to students. Each of these variables is represented with a letter or symbol (which is sometimes Greek like alpha or sigma) and then each variable is also associated with a unit. It's easy for all of this information to quickly become overwhelming for students, and therefore it is vital for teachers to take time to construct meaning from all of these symbols and specific vocabulary words (ie, velocity vs. speed). Teachers can use tools to clarify all of this information like having a running equation wall on a [[Vertical nonpermanent surface]] and posting equation sheets on [[Canvas]] that include all of the relevant equations and the meanings of each of the variables including the associated units.
 
 ### Action & Expression
 
