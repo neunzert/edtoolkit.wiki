@@ -1,1 +1,3 @@
-Placeholder text
+[Edpuzzle](https://edpuzzle.com/discover) is an online platform oriented around educational videos. An Edpuzzle assignment consists of (1) a video, and (2) a series of questions or notes associated with specific timestamps in the video. Questions can be multiple choice, free-response, matching, etc. They can be skippable (that is, the student can continue with the video before answering) or not (the rest of the video is locked until the student answers).
+
+Edpuzzles are particularly useful for [[flipping the classroom|Teaching Strategies#Flipped Classroom]], because they allow students to learn at home from videos, while still creating a level of active engagement with the material, and incorporating some [[assessment|Assessment Strategies]].
