@@ -1,3 +1,18 @@
 
+Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: https://www.youtube.com/@FlippingPhysics
+
+Harvard University (n.d.) Flipped Classroom. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms
+
+Kahoot (n.d.) Make learning awesome. Retrieved from: (https://kahoot.com/.
 
 Little Shop of Physics (n.d.). Lesson Plans and Guides- Little Shop of Physics. Colorado State University. Retrieved from:https://www.lsop.colostate.edu/lesson-plans-guides/
+
+McCarthy, J. (December 13, 2021).Using Gamification to Ignite Student Learning. Edutopia. Retrieved from:https://www.edutopia.org/article/using-gamification-ignite-student-learning/
+
+Minecraft (n.d.) Physical Education. Minecraft Education. Retrieved from:https://education.minecraft.net/en-us/resources/science/physics
+
+NASA (n.d.) Cosmic Times Lesson Plans. Imagine the Universe. Retrieved from:https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/educators/guide/overview/lessons.html
+
+Teach Engineering (n.d.) Browse K-12 STEM Curriculum. Retrieved from: https://www.teachengineering.org/curriculum/browse?subjectArea=Physics
+
+Wolpert, H. (August, 11,2016). What the Heck is Inquiry_Based Learning? Edutopia. Retrieved from: https://www.edutopia.org/article/blog-what-heck-inquiry-based-learning-heather-wolpert-gawron/
