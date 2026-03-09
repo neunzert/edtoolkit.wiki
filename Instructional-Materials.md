@@ -23,3 +23,7 @@ The basic components of these instructional materials will include:
 * A data table or some other way to organize the data that students record from the lab
 * Students could plot and analyze data using a tool like [[Desmos graphing calculator]]
 * Follow up questions that assess student knowledge on the physics concepts included in the lab
+
+## Instructional Materials for Simulated Lab
+
+Educators could also take advantage of Physics simulations to carry out lab experiments with platforms like [[PhET]]
