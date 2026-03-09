@@ -12,3 +12,13 @@ In Physics, direct, explicit instruction for modeling problem solving is extreme
 
 ## Instructional Materials for Lab Activities
 Labs are another critical component of a Physics class, and the materials needed are going to vary depending on the type of lab. Most high school Physics classes should begin with some kind of unit on Kinematics, also known as the study of motion. Some critical pieces of lab equipment for a kinematics lab would include a track system, roller carts, a Photogate sensor, and some kind of graphing analysis application like Vernier.
+
+A lab that involves simple harmonic motion might involve a series of springs that have different spring constants (k), a variety of masses, and a timer. Students can extrapolate the spring constant based on the mass and timing the period of oscillations. 
+
+These are just some example labs and teachers will want to create instructional materials that accompany these labs. 
+
+The basic components of these instructional materials will include:
+* A lab procedure with step by step instructions of how to carry out the activity/ experiment
+* Lab safety requirements if they are applicable. This could include a lab safety contract that students and their parents have to sign at the beginning of the term
+* A data table or some other way to organize the data that students record from the lab
+* Follow up questions that assess student knowledge on the physics concepts included in the lab
