@@ -11,3 +11,5 @@ This page is being written as a project for EDU 563: Technologies for Teaching a
 - [[Assessment Strategies]]
 - [[UDL and Differentiation]]
 - [[Educational Technology Tools]]
+
+![alt](url)
