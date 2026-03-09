@@ -1,8 +1,4 @@
-This page is being written as a project for EDU 563: Technologies for Teaching and Learning at Central Washington University, winter 2026. It is a work in progress.
-
-# Overview
-
-# Contributors
+The authors of this page, Ansel Neunzert and Chanelle Cadot are both physics educators enrolled in the Central Washington University Masters of Arts in Teaching program. This page is being written as a project for EDU 563: Technologies for Teaching and Learning, winter 2026.
 
 # Sections
 
