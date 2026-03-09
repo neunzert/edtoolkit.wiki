@@ -1,10 +1,12 @@
 CAST (2024). CAST Universal Design for Learning Guidelines version 3.0. Retrieved from https://udlguidelines.cast.org/
 
+Edpuzzle (n.d.). Edpuzzle [Web application]. https://edpuzzle.com/
+
 Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: https://www.youtube.com/@FlippingPhysics
 
 Harvard University (n.d.) Flipped Classroom. The Derek Bok Center for Teaching and Learning. Retrieved from: https://bokcenter.harvard.edu/flipped-classrooms
 
-Kahoot (n.d.) Make learning awesome. Retrieved from: https://kahoot.com/.
+Kahoot (n.d.) Kahoot. https://kahoot.com/.
 
 Little Shop of Physics (n.d.). Lesson Plans and Guides- Little Shop of Physics. Colorado State University. Retrieved from:https://www.lsop.colostate.edu/lesson-plans-guides/
 
