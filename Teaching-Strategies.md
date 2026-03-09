@@ -37,6 +37,9 @@ Resources for Inquiry-Based Learning:
 
 - Phet simulations can be used for Inquiry-Based Learning. Teacher can provide students with a link of a simulation and have students develop and explore a question based on their interaction with the physics-related simulation.
 
+## Phenomenon-based learning
+Phenomenon-based learning is a strategy that builds student engagement by starting off a lesson or unit by observing an interesting phenomenon. [NOAA's "Science on a Sphere" project recommends](https://sos.noaa.gov/education/phenomenon-based-learning) that teachers select phenomena which are "visually interesting and not easily understood at first glance". [Peer Physics](https://peerphysics.org/) is an example of a curriculum structured around *anchoring phenomena* for each unit.
+
 ## Collaborative Learning:
 
 This learning strategy involves students working with each other in small groups in class to deepen their understanding of course content through discussion and problem-solving activities (Cornell University, n.d.).
