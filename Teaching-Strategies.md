@@ -21,10 +21,16 @@ https://kahoot.com/.
 ## Inquiry-Based Learning 
 This teaching strategy is about facilitating student curiosity through 4 steps that include:
 
-1. Students develop questions- You as an educator have guided them in creating a problem statement.
+1. Students develop questions - you as an educator have guided them in creating a problem statement.
 2. Give students class time to research the topic and the educator will model methods of researching
 3. Have students present what they learned in some kind of artifact
 4. Have students reflect on the process of researching their topic and what did and didn't work for them (Wolpert, 2016).
+
+Inquiry-based learning can often be done in the context of labs. For example, many experimental questions take the form "how is (independent variable) related to (dependent variable), if at all?" Requiring experimental questions to fit this (or another) format may help students identify testable questions, even if the decision of *which* variables to test remains open-ended.
+
+Another important part of inquiry is pushing students to ask questions for which they *don't already know the answer.* This can encourage students to move beyond "confirmation" style reasoning (where they seek to reproduce textbook answers) and toward genuine inquiry.
+
+More scaffolded forms of inquiry-based learning may involve directly posing a problem to students, but leaving the method of approaching it partially or entirely open-ended.
 
 Resources for Inquiry-Based Learning:
 
@@ -37,7 +43,9 @@ This learning strategy involves students working with each other in small groups
 Types of Physics-related activities for collaborative learning:
 
 - Labs
-- Projects (mouse trap car, wooden bridge design, egg drop experiment)
+- Building projects (mouse trap car, wooden bridge design, egg drop experiment)
+- Collaborative problem-solving on a shared [[whiteboard|vertical nonpermanent surfaces]].
+- Collaborative research (looking up information on a subject using library or online resources)
 
 Resources for collaborative learning: 
 
