@@ -55,7 +55,7 @@ Types of Physics-related activities for collaborative learning:
 Resources for collaborative learning: 
 
 - [[Pivot Interactives]] can be [[used with collaborative learning|Pivot Interactives#collaborative learning]], as students (usually in pairs) work through a lab activity and discuss together 
-- The following link contains many links for lesson plan ideas that include collaborative projects like the mouse trap car and designing a wooden bridge. (https://www.teachengineering.org/curriculum/browse?subjectArea=Physics)
+- [Teach Engineering](https://www.teachengineering.org/curriculum/browse?subjectArea=Physics) provides many lesson plan ideas that include collaborative projects like the mouse trap car and designing a wooden bridge.
 
 ## References
 Flipping Physics (n.d.). Home[YouTube channel]. YouTube. Retrieved from: https://www.youtube.com/@FlippingPhysics
