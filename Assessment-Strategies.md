@@ -47,6 +47,10 @@ There are two distinct ways to create and assess data tables and plots in a phys
 
 ### Spoken reasoning
 
+Assessing students' spoken reasoning is a core part of teaching in a physics classroom. Students often express their reasoning verbally when seeking help with a written assignment, or trying to figure out a difficult concept. Because the teacher can easily ask follow-up questions, this can be a very effective and fast way to figure out a student's current level of understanding and provide individualized support.
+
+For more formal assignments, spoken reasoning can also be useful. For example, students can give live presentations in class (often using PowerPoint, Canva, or another means of creating slides) or create videos (which is a supported [[Canvas]] submission type). This kind of assessment may be well suited for projects and labs, where students need to explain their reasoning on an open-ended problem while simultaneously presenting images and other visuals.
+
 ### Physical objects built/designed
 
 In a physics classroom, an educator can facilitate the building and designing of many different types of objects that represent a key concept in Physics. A few that come quickly to mind are an Egg drop apparatus, a mouse-trap car, or a Cartesian Diver.
