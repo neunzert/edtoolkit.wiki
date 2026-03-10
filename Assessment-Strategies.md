@@ -35,6 +35,8 @@ Written words can be important way of assessing student's conceptual reasoning, 
 
 ### Written work (diagrams)
 
+Diagrams are a particularly useful way of assessing student reasoning about forces (among other physics concepts), because forces are vectors and can be represented as arrows on a page. In terms of technology, asking students to draw force diagrams requires that they be able to draw in the first place-- so it can be more difficult to use with online assessments. One option for digital worksheets is to use [[Kami]], a PDF annotation tool. Another option is for students to select or drag-and-drop arrows of various sizes and angles, which is used in some [[Pivot|Pivot Interactives]] labs. 
+
 ### Written work (data tables and plots)
 
 ### Spoken reasoning
