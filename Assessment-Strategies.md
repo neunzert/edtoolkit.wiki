@@ -39,6 +39,8 @@ Diagrams are a particularly useful way of assessing student reasoning about forc
 
 ### Written work (data tables and plots)
 
+There are two distinct ways to create and assess data tables and plots in a physics class, which differ by the technology used. First, this work can be done by hand on paper or [[whiteboards|Vertical nonpermanent surface]]. Second, it can be done using digital tables and graphs (for instance with [[Desmos|Desmos graphing calculator]]. These methods of assessment differ substantially, because digital tools are doing some of the conceptual and technical work for the student: auto-calculating values in a table from a formula, for instance, or adding points to a plot. If the goal is to assess reasoning about the location of points on a plot or to assess students' abilities to substitute known values into an equation and simplify, the digital option wouldn't be appropriate. However, if the goal is to assess different or more advanced forms of reasoning (like interpreting what the slope of a line means in a given experiment), then the digital option can be used to skip over more rote steps.
+
 ### Spoken reasoning
 
 ### Physical objects built/designed
