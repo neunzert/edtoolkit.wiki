@@ -12,7 +12,7 @@ This toolkit is intended for educators teaching high school physics. It addresse
 
 # How to use this page
 
-This page is constructed as a wiki, which itself a specific technology! On a wiki, pages are organized in an interlinked, "flat" structure, meaning that the information forms a web rather than a nested list. To make the best use of this wiki, start with any topic of interest, and follow the links to discover relationships between different pages. Some links also lead to external information. If you're looking for detailed information any specific external link (besides its URL), try the [[References]] page.
+This page is constructed as a wiki, which itself a specific educational technology! On a wiki, pages are organized in an interlinked, "flat" structure, meaning that the information forms a web rather than a nested list. To make the best use of this wiki, start with any topic of interest, and follow the links to discover relationships between different pages. Some links also lead to external information. If you're looking for detailed information any specific external link (besides its URL), try the [[References]] page.
 
 # Sections
 
