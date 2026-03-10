@@ -1,19 +1,12 @@
-This page is an index of various UDL and differentiation topics mentioned across this project, organized by theme.
+This page is an index of various UDL (universal design for learning) and differentiation topics mentioned across this project, organized by theme.
 
 The three principles of UDL guidelines are Multiple Means of Engagement, Representation, and Action & Expression (CAST, 2024).
 
 ### Multiple Means of Engagement
 
-The principle of multiple means of engagement is the idea of creating different ways that students can engage in your class, which includes designing different options for welcoming student interests, sustaining effort and persistence, and emotional capacity.
+There should be multiple ways for students to engage in class, including different options for connecting to student interests, and multiple means of [[assessing|Assessment strategies]] student learning. Some key areas to consider are joy, play, choice, and relevance.
 
-When designing different options for welcoming student interest, an educator should consider how to incorporate joy and play, how to optimize choice and relevance, and how to address bias.
-
-Tips and Tools for incorporating joy and play:
-This is where teachers can consider how to gamify and in Physics, some tools that can be used for gamification including Kahoot, pHet, and Minecraft games. 
-
-Joy can also be infused with projects and activities since students can usually get excited about building things. 
-
-Optimizing relevance comes with connecting Physics to [[real-world phenomena|Teaching Strategies#Phenomenon-based learning]]. These real-world phenomena can be as simple as referencing them like connecting waves and optics to rainbows or interactions of electric particles in magnetic fields with auroras. Or, real-world phenomena can be used as a question that then ground the rest of the lesson. For example, why does tire pressure go down in the winter with colder temperatures? Or, why is it that the oceans drive climate on Earth? Then to really make the learning relevant, students can examine real-world data that ties to the phenomena. 
+One option for incorporating joy and play (in both practice and assessment) can be gamification, supported by tools like [[Kahoot]] and some [[PhET]] labs. Another option is hands-on projects; students usually get excited about [[building things|Assessment Strategies#Physical objects built/designed]]. Relevance can be increased by connecting physics learning to [[real-world phenomena|Teaching Strategies#Phenomenon-based learning]]. 
 
 ### Multiple Means of Representation
 
