@@ -16,8 +16,7 @@
 
 - Minecraft: there are several Physics related activities built into Minecraft including a world where students can build roller coasters to explore conservation of energy principles and another world for students to explore projectile motion (https://education.minecraft.net/en-us/resources/science/physics) 
 
-- Kahoot: Is an online game-based learning platform. Teachers can make quizzes that learners can access via a web browser or the app. Students can customize their characters, and the app keeps track of the "winner", so this provides some gamification and friendly competition. 
-https://kahoot.com/.  
+- [[Kahoot]] Is an online game-based learning platform. Teachers can make quizzes that learners can access via a web browser or the app. Students can customize their characters, and the app keeps track of the "winner", so this provides some gamification and friendly competition. 
 
 ## Inquiry-Based Learning 
 This teaching strategy is about facilitating student curiosity through 4 steps that include:
