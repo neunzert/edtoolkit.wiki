@@ -6,7 +6,7 @@ The three principles of UDL guidelines are Multiple Means of Engagement, Represe
 
 There should be multiple ways for students to engage in class, including different options for connecting to student interests, and multiple means of [[assessing|Assessment strategies]] student learning. Some key areas to consider are joy, play, choice, and relevance.
 
-One option for incorporating joy and play (in both practice and assessment) can be gamification, supported by tools like [[Kahoot]] and some [[PhET]] labs. Another option is hands-on projects; students usually get excited about [[building things|Assessment Strategies#Physical objects built/designed]]. Relevance can be increased by connecting physics learning to [[real-world phenomena|Teaching Strategies#Phenomenon-based learning]]. 
+One option for incorporating joy and play (in both practice and assessment) can be gamification, supported by tools like [[Kahoot]] and some [[PhET|PhET simulations]] labs. Another option is hands-on projects; students usually get excited about [[building things|Assessment Strategies#Physical objects built/designed]]. Relevance can be increased by connecting physics learning to [[real-world phenomena|Teaching Strategies#Phenomenon-based learning]]. 
 
 ### Multiple Means of Representation
 
