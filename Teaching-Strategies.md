@@ -14,7 +14,7 @@
 
 **Resources for Gamification**
 
-- Minecraft: there are several Physics related activities built into Minecraft including a world where students can build roller coasters to explore conservation of energy principles and another world for students to explore projectile motion (https://education.minecraft.net/en-us/resources/science/physics) 
+- Minecraft: there are several physics related activities [built into Minecraft]((https://education.minecraft.net/en-us/resources/science/physics), including a world where students can build roller coasters to explore conservation of energy principles, and another world for students to explore projectile motion.
 
 - [[Kahoot]] Is an online game-based learning platform. Teachers can make quizzes that learners can access via a web browser or the app. Students can customize their characters, and the app keeps track of the "winner", so this provides some gamification and friendly competition. 
 
