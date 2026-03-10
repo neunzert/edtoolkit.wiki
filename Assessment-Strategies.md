@@ -29,9 +29,13 @@ These responses require the educator to look at or listen to the responses of th
 
 Showing your work is a skill, which has to be modeled and guided. It's both a practical method and a form of scientific communication. One common structure for teaching students how to show their work is the GUESS method, which divides problem-solving into either four or five steps: (1) identify the **given** values in the problem, (2) identify the **unknown** value to be solved for, (3) identify useful **equations**, and (4/5) **substitute** and **solve**. Substitute and solve are sometimes grouped and sometimes split, or their order is changed. (Solving the algebraic equation before substituting values is more typical of experts, but can be daunting for students.)
 
+It can be difficult to find a way for students to show their algebraic work online. One option is the PDF annotation tool [[Kami]].
+
 ### Written work (words)
 
 Written words can be important way of assessing student's conceptual reasoning, particularly for students who do not have high math skills. However, it can be difficult to prompt for written responses that are specific enough to assess technical understanding. This can be made more difficult by the fact that many physics terms have colloquial meanings as well (examples: work, force, potential, massive). Open-ended experimental reasoning is another common difficulty-- a prompt like "how could you decrease the error in this experiment?" can easily be met with responses like "by following the instructions more carefully" which don't yield much evidence of physics thinking. Questions have to be precisely phrased, and students need guidance about what to include in their answers. One common structure for teaching students to answer open-ended laboratory questions is Claim, Evidence, Reasoning (CER).  
+
+Generally, it's easy to collect free-response writing for online assignments, since tools like [[Canvas]] support text entry as a standard type of submission. This also circumvents the difficulty of reading students' handwriting. However, it's also important to note that digital text can be easily copied from external sources, including other authors and generative AI.
 
 ### Written work (diagrams)
 
