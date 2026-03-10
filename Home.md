@@ -8,7 +8,7 @@ Ansel Neunzert is currently student-teaching Introductory and AP physics at a hi
 
 # Intended audience
 
-This toolkit is intended for educators teaching high school physics. It addresses the intersection of [[educational technology tools]] with [[teaching|Teaching Strategies]] and [[assessment|Assessment Strategies]] in physics classrooms. The recommendations and observations here are meant to help educators integrate technology in our classrooms to increase engagement, relevancy, [[accessibility|UDL and differentiation]], and student learning. 
+This toolkit is intended for educators teaching high school physics. It addresses the intersection of [[educational technology tools]] with [[teaching|Teaching Strategies]] and [[assessment|Assessment Strategies]] in physics classrooms. The recommendations and observations here are meant to help educators integrate technology in our classrooms to increase engagement, relevance, [[accessibility|UDL and differentiation]], and student learning. 
 
 # How to use this page
 
@@ -16,10 +16,10 @@ This page is constructed as a wiki, which itself a specific technology! On a wik
 
 # Sections
 
-- [[Instructional Materials]]
+- [[Educational Technology Tools]]
+- [[UDL and Differentiation]]
 - [[Teaching Strategies]]
 - [[Assessment Strategies]]
-- [[UDL and Differentiation]]
-- [[Educational Technology Tools]]
+- [[Instructional Materials]]
 - [[References]]
 
