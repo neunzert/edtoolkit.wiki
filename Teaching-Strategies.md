@@ -40,6 +40,8 @@ Resources for Inquiry-Based Learning:
 ## Phenomenon-based learning
 Phenomenon-based learning is a strategy that builds student engagement by starting off a lesson or unit by observing an interesting phenomenon. [NOAA's "Science on a Sphere" project recommends](https://sos.noaa.gov/education/phenomenon-based-learning) that teachers select phenomena which are "visually interesting and not easily understood at first glance". [Peer Physics](https://peerphysics.org/) is an example of a curriculum structured around *anchoring phenomena* for each unit.
 
+Incorporating real-world phenomena can be as simple as referencing them, like connecting waves and optics to rainbows or interactions of electric particles in magnetic fields with auroras. Alternatively, real-world phenomena can be used to pose a question which grounds the rest of the lesson/unit. For example, why does tire pressure go down in the winter with colder temperatures? Why is it that the oceans drive climate on Earth? Finally, students can examine real-world data that ties to the phenomenon.
+
 ## Collaborative Learning:
 
 This learning strategy involves students working with each other in small groups in class to deepen their understanding of course content through discussion and problem-solving activities (Cornell University, n.d.).
